@@ -1,0 +1,15 @@
+.ul_list{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    list-style: none;
+    gap: 15px;
+}
+
+nav{
+    border-bottom: 1px solid burlywood;
+}
+
+.ul_list a.active{
+    color:blue
+}
